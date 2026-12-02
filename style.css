@@ -1,0 +1,111 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: radial-gradient(circle at top, #1c1c1c 0%, #000000 70%);
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  color: #e9e4d4;
+}
+
+.card {
+  width: 380px;
+  max-width: 100%;
+  background: #141414;
+  border: 2px solid #d4af37;
+  border-radius: 20px;
+  padding: 0 28px 28px;
+  margin: 20px auto;
+  text-align: center;
+  overflow: hidden;
+  box-shadow: 0 0 40px rgba(212, 175, 55, 0.18);
+}
+
+.banner {
+  height: 110px;
+  margin: 0 -28px;
+  background: linear-gradient(135deg, #d4af37, #8a6d1d 60%, #141414);
+}
+
+.photo {
+  width: 130px;
+  height: 130px;
+  margin: -65px auto 0;
+  border-radius: 50%;
+  border: 4px solid #d4af37;
+  background: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  position: relative;
+}
+
+.photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  inset: 0;
+}
+
+.photo span {
+  font-size: 42px;
+  font-weight: 700;
+  color: #d4af37;
+}
+
+h1 {
+  margin-top: 16px;
+  font-size: 28px;
+  color: #f5d76e;
+  letter-spacing: 0.5px;
+}
+
+.role {
+  margin-top: 4px;
+  font-size: 14px;
+  color: #b9b29c;
+}
+
+.section {
+  margin-top: 22px;
+  padding-top: 18px;
+  border-top: 1px solid #3a3320;
+  text-align: left;
+}
+
+.section h2 {
+  font-size: 16px;
+  color: #d4af37;
+  margin-bottom: 8px;
+}
+
+.section p,
+.section li {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #d8d3c2;
+}
+
+.section ul { list-style: none; }
+.section li { padding: 3px 0; }
+.section b { color: #f5d76e; font-weight: 600; }
+
+a { color: #f5d76e; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.btn {
+  display: inline-block;
+  margin-top: 24px;
+  padding: 10px 26px;
+  background: #d4af37;
+  color: #000;
+  font-weight: 600;
+  border-radius: 30px;
+}
+
+.btn:hover { background: #f5d76e; text-decoration: none; }
